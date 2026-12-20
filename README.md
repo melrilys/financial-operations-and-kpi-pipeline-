@@ -24,12 +24,13 @@ financial-operations-and-kpi-pipeline/
 
 ## Key Metrics (Q1 Sample)
 
+
 | Metric | Value |
 | :--- | :--- |
-| **Total Revenue** | $140,100.00 |
-| **Total Expenses** | $48,100.00 |
-| **Net Profit** | $92,000.00 |
-| **Profit Margin** | 65.67% |
+| **Total Revenue** | $126,100.00 |
+| **Total Expenses** | $45,800.00 |
+| **Net Profit** | $80,300.00 |
+| **Profit Margin** | 63.68% |
 
 Full departmental analysis and recommendations are available in [`docs/executive_report.md`](docs/executive_report.md).
 
