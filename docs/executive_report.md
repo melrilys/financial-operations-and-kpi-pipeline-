@@ -5,10 +5,10 @@ Analysis of 20 Q1 operational transactions across six departments (`Sales`, `Tec
 
 ## Financial Highlights
 
-- **Total Revenue:** $140,100.00 (8 completed deals)
-- **Total Expenses:** $48,100.00 (12 approved operational expenses)
-- **Net Profit:** $92,000.00
-- **Net Profit Margin:** 65.67%
+- **Total Revenue:** $126,100.00 (8 completed deals)
+- **Total Expenses:** $45,800.00 (12 approved operational expenses)
+- **Net Profit:** $80,300.00
+- **Net Profit Margin:** 63.68%
 
 ## Revenue & Cost Breakdown
 
